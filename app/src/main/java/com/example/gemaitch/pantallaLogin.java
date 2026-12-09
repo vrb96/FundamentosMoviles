@@ -1,5 +1,6 @@
 package com.example.gemaitch;
 
+import android.content.Intent;
 import android.os.Bundle;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -20,5 +21,19 @@ public class pantallaLogin extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+        // Botón Iniciar Sesión -> abre MainActivity y cierra Login para que no regrese con el botón "Atrás"
+        findViewById(R.id.btnIniciarSesion).setOnClickListener(v -> {
+            Intent intent = new Intent(pantallaLogin.this, MainActivity.class);
+            startActivity(intent);
+            finish();
+        });
+
+// Texto Registrarse -> abre pantallaCrearCuenta
+        findViewById(R.id.tvRegistrarse).setOnClickListener(v -> {
+            Intent intent = new Intent(pantallaLogin.this, pantallaCrearCuenta.class);
+            startActivity(intent);
+        });
+
     }
 }
