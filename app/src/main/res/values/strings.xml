@@ -1,3 +1,55 @@
 <resources>
     <string name="app_name">GEMAITCh</string>
+
+    <!-- Contador -->
+    <string name="caracteres_contador">%1$d / 300 caracteres</string>
+    <string name="total_reportes">%1$d reportes</string>
+    <string name="un_reporte">1 reporte</string>
+
+    <!-- Opciones de Semestre -->
+    <string-array name="semestres_array">
+        <item>Agosto – Diciembre 2026</item>
+        <item>Enero – Junio 2026</item>
+        <item>Agosto – Diciembre 2025</item>
+        <item>Enero – Junio 2025</item>
+        <item>Agosto – Diciembre 2024</item>
+    </string-array>
+
+    <!-- Opciones de Edificios (B-V Excluyendo F, G, H, I, J, K, L, N, O, Q, T, U + R1 y R2) -->
+    <string-array name="edificios_array">
+        <item>Selecciona un edificio</item>
+        <item>Edificio B</item>
+        <item>Edificio C</item>
+        <item>Edificio D</item>
+        <item>Edificio E</item>
+        <item>Edificio M</item>
+        <item>Edificio P</item>
+        <item>Edificio R</item>
+        <item>Edificio R1</item>
+        <item>Edificio R2</item>
+        <item>Edificio S</item>
+        <item>Edificio V</item>
+    </string-array>
+
+    <!-- Opciones de Falla para Aula (Cortas y simples) -->
+    <string-array name="tipos_falla_aula_array">
+        <item>Selecciona el tipo de falla</item>
+        <item>Computadora / CPU no enciende</item>
+        <item>Proyector descompuesto o sin imagen</item>
+        <item>Periféricos dañados o faltantes</item>
+        <item>Cableado roto o desconectado</item>
+        <item>Sin conexión a Internet / Red</item>
+        <item>Pantalla de proyección dañada</item>
+        <item>Perfil de usuario bloqueado</item>
+        <item>Otro problema en el aula</item>
+    </string-array>
+
+    <!-- Opciones de Problema para Cuenta Teams (Cortas y simples) -->
+    <string-array name="tipos_problema_teams_array">
+        <item>Selecciona el tipo de problema</item>
+        <item>Restablecimiento de contraseña</item>
+        <item>Cambio de número telefónico</item>
+        <item>Cuenta institucional bloqueada</item>
+        <item>Acceso a grupos / clases de Teams</item>
+    </string-array>
 </resources>
