@@ -76,6 +76,14 @@ public class MainActivity extends AppCompatActivity {
             });
         }
 
+        View cardAvatar = findViewById(R.id.cardAvatar);
+        if (cardAvatar != null) {
+            cardAvatar.setOnClickListener(v -> {
+                Intent intent = new Intent(MainActivity.this, pantallaAjustes.class);
+                startActivity(intent);
+            });
+        }
+
         actualizarContadores();
     }
 
