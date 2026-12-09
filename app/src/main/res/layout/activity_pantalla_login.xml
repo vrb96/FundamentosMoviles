@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -39,7 +38,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
-            android:text="ITCh Soporte"
+            android:text="GEMA ITCh"
             android:textColor="#305288"
             android:textSize="30sp"
             android:textStyle="bold" />
@@ -93,7 +92,6 @@
             app:boxCornerRadiusTopStart="12dp"
             app:boxStrokeColor="#E5E7EB"
             app:boxStrokeWidth="1dp"
-            app:endIconDrawable="@drawable/ic_check"
             app:endIconMode="custom"
             app:endIconTint="#16A34A"
             app:hintEnabled="false"
@@ -135,7 +133,6 @@
             app:boxCornerRadiusTopStart="12dp"
             app:boxStrokeColor="#E5E7EB"
             app:boxStrokeWidth="1dp"
-            app:endIconDrawable="@drawable/ic_close"
             app:endIconMode="custom"
             app:endIconTint="#DC2626"
             app:hintEnabled="false"
@@ -161,7 +158,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
             android:text="Usa al menos 6 caracteres."
-            android:textColor="#DC2626"
+            android:textColor="#908C8C"
             android:textSize="12sp"
             android:visibility="visible" />
 
@@ -178,7 +175,7 @@
             android:textSize="15sp"
             android:textStyle="bold"
             app:cornerRadius="12dp"
-            app:icon="@drawable/ic_arrrow_forward"
+            app:icon="@drawable/ic_arrow_forward"
             app:iconGravity="textEnd"
             app:iconPadding="8dp"
             app:iconTint="#FFFFFF" />
